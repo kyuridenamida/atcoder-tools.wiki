@@ -18,7 +18,7 @@ python3 -m twine upload --repository-url https://test.pypi.org/legacy/ dist/*
 
 To install the test package, you can run this:
 ```
-pip install --index-url https://test.pypi.org/simple/ atcoder-tools
+pip3 install --index-url https://test.pypi.org/simple/ atcoder-tools
 ```
 
 Deploy your package to the real PyPi after confirming your package works correctly with the test package:
