@@ -16,7 +16,10 @@ pip install -i https://test.pypi.org/simple/ atcodertools=={version} --user
 ```
 
 **Trouble Shooting** If you get some exception about dependency unsatisfaction, that's because test PyPI doesn't have the necessary dependencies.
-So, run the following command: `poetry export -f requirements.txt | pip install -r /dev/stdin`
+So, run the following command: 
+```
+poetry export -f requirements.txt | pip install -r /dev/stdin
+```
 
 
 
